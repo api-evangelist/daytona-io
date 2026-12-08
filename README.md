@@ -72,9 +72,8 @@ Daytona is open-source, secure, and elastic infrastructure for running AI-genera
 
 Everything profiled for Daytona is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/daytona-io/](https://apis.io/providers/daytona-io/)** — or go straight to one of the APIs or properties below.
 
-### APIs (39)
+### APIs (28)
 
-- [Daytona Admin API](https://apis.io/apis/daytona-io/daytona-io-admin-api/) — The admin API from Daytona — 15 operation(s) for admin.
 - [Daytona API Keys API](https://apis.io/apis/daytona-io/daytona-io-api-keys-api/) — The api-keys API from Daytona — 4 operation(s) for api-keys.
 - [Daytona Audit API](https://apis.io/apis/daytona-io/daytona-io-audit-api/) — The audit API from Daytona — 1 operation(s) for audit.
 - [Daytona Computer Use API](https://apis.io/apis/daytona-io/daytona-io-computer-use-api/) — The computer-use API from Daytona — 32 operation(s) for computer-use.
@@ -100,19 +99,9 @@ Everything profiled for Daytona is published on APIs.io rather than in this repo
 - [Daytona Users API](https://apis.io/apis/daytona-io/daytona-io-users-api/) — The users API from Daytona — 5 operation(s) for users.
 - [Daytona Volumes API](https://apis.io/apis/daytona-io/daytona-io-volumes-api/) — The volumes API from Daytona — 3 operation(s) for volumes.
 - [Daytona Webhooks API](https://apis.io/apis/daytona-io/daytona-io-webhooks-api/) — The webhooks API from Daytona — 3 operation(s) for webhooks.
-- [Daytona Workspace API](https://apis.io/apis/daytona-io/daytona-io-workspace-api/) — The workspace API from Daytona — 12 operation(s) for workspace.
-- [Daytona Admin API](https://apis.io/apis/daytona-io/daytona-io-daytona-admin-api-api/) — The Daytona Admin API API from Daytona — 0 operation(s) for daytona admin api.
-- [Daytona Api Keys API](https://apis.io/apis/daytona-io/daytona-io-daytona-api-keys-api-api/) — The Daytona Api Keys API API from Daytona — 0 operation(s) for daytona api keys api.
-- [Daytona Health API](https://apis.io/apis/daytona-io/daytona-io-daytona-health-api-api/) — The Daytona Health API API from Daytona — 0 operation(s) for daytona health api.
-- [Daytona Organizations API](https://apis.io/apis/daytona-io/daytona-io-daytona-organizations-api-api/) — The Daytona Organizations API API from Daytona — 0 operation(s) for daytona organizations api.
-- [Daytona Preview API](https://apis.io/apis/daytona-io/daytona-io-daytona-preview-api-api/) — The Daytona Preview API API from Daytona — 0 operation(s) for daytona preview api.
-- [Daytona Sandbox API](https://apis.io/apis/daytona-io/daytona-io-daytona-sandbox-api-api/) — The Daytona Sandbox API API from Daytona — 0 operation(s) for daytona sandbox api.
-- [Daytona Snapshots API](https://apis.io/apis/daytona-io/daytona-io-daytona-snapshots-api-api/) — The Daytona Snapshots API API from Daytona — 0 operation(s) for daytona snapshots api.
-- [Daytona Toolbox API](https://apis.io/apis/daytona-io/daytona-io-daytona-toolbox-api-api/) — The Daytona Toolbox API API from Daytona — 0 operation(s) for daytona toolbox api.
-- [Daytona Users API](https://apis.io/apis/daytona-io/daytona-io-daytona-users-api-api/) — The Daytona Users API API from Daytona — 0 operation(s) for daytona users api.
-- [Daytona Volumes API](https://apis.io/apis/daytona-io/daytona-io-daytona-volumes-api-api/) — The Daytona Volumes API API from Daytona — 0 operation(s) for daytona volumes api.
-- [Daytona Webhooks API](https://apis.io/apis/daytona-io/daytona-io-daytona-webhooks-api-api/) — The Daytona Webhooks API API from Daytona — 0 operation(s) for daytona webhooks api.
-- [Daytona Filesystem API](https://apis.io/apis/daytona-io/daytona-io-filesystem-api/) — The Filesystem API from Daytona — 12 operation(s) for filesystem.
+- [Daytona Secret API](https://apis.io/apis/daytona-io/daytona-io-secret-api/) — The secret API from Daytona — 3 operation(s) for secret.
+- [Daytona Warm Pools API](https://apis.io/apis/daytona-io/daytona-io-warm-pools-api/) — The warm-pools API from Daytona — 2 operation(s) for warm-pools.
+- [Daytona Filesystem API](https://apis.io/apis/daytona-io/daytona-io-filesystem-api/) — The Filesystem API from Daytona, for filesystem.
 
 ### Published properties
 
@@ -131,23 +120,48 @@ Multi-step workflows that chain operations into a business task.
 - [Daytona Restore an Archived Sandbox](https://apis.io/arazzos/daytona-io/daytona-io-restore-archived-sandbox-workflow/)
 - [Daytona Stop and Archive a Sandbox](https://apis.io/arazzos/daytona-io/daytona-io-stop-and-archive-sandbox-workflow/)
 
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Daytona Io Webhooks](https://apis.io/asyncapis/daytona-io/daytona-io-webhooks/)
+
 #### Agentic access (1)
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Daytona Io Agentic Access](https://apis.io/agentic-access/daytona-io/daytona-io-agentic-access/)
+- [Daytona Agentic Access](https://apis.io/agentic-access/daytona-io/daytona-io-agentic-access/)
 
-#### JSON Schema (7)
+#### JSON Schema (95)
 
 The data models the API reads and writes.
 
 - [ApiKeyResponse](https://apis.io/schemas/daytona-io/daytona-api-key/)
-- [Organization](https://apis.io/schemas/daytona-io/daytona-organization/)
-- [Sandbox](https://apis.io/schemas/daytona-io/daytona-sandbox/)
-- [SnapshotDto](https://apis.io/schemas/daytona-io/daytona-snapshot/)
-- [User](https://apis.io/schemas/daytona-io/daytona-user/)
-- [VolumeDto](https://apis.io/schemas/daytona-io/daytona-volume/)
-- [WebhookEvent](https://apis.io/schemas/daytona-io/daytona-webhook/)
+- [AccessibilityNodesResponse](https://apis.io/schemas/daytona-io/daytona-io-accessibility-nodes-response/)
+- [AccountProvider](https://apis.io/schemas/daytona-io/daytona-io-account-provider/)
+- [ApiKeyList](https://apis.io/schemas/daytona-io/daytona-io-api-key-list/)
+- [ApiKeyResponse](https://apis.io/schemas/daytona-io/daytona-io-api-key-response/)
+- [AuditScenarios](https://apis.io/schemas/daytona-io/daytona-io-audit-scenarios/)
+- [CodeRunRequest](https://apis.io/schemas/daytona-io/daytona-io-code-run-request/)
+- [CompletionList](https://apis.io/schemas/daytona-io/daytona-io-completion-list/)
+- [CompressedScreenshotResponse](https://apis.io/schemas/daytona-io/daytona-io-compressed-screenshot-response/)
+- [ComputerUseStartResponse](https://apis.io/schemas/daytona-io/daytona-io-computer-use-start-response/)
+- [ComputerUseStopResponse](https://apis.io/schemas/daytona-io/daytona-io-computer-use-stop-response/)
+- [CreateApiKey](https://apis.io/schemas/daytona-io/daytona-io-create-api-key/)
+- [CreateContextRequest](https://apis.io/schemas/daytona-io/daytona-io-create-context-request/)
+- [CreateDockerRegistry](https://apis.io/schemas/daytona-io/daytona-io-create-docker-registry/)
+- [CreateIdentityProvider](https://apis.io/schemas/daytona-io/daytona-io-create-identity-provider/)
+- [CreateLinkedAccount](https://apis.io/schemas/daytona-io/daytona-io-create-linked-account/)
+- [CreateRunner](https://apis.io/schemas/daytona-io/daytona-io-create-runner/)
+- [CreateRunnerResponse](https://apis.io/schemas/daytona-io/daytona-io-create-runner-response/)
+- [CreateSecret](https://apis.io/schemas/daytona-io/daytona-io-create-secret/)
+- [CreateSnapshot](https://apis.io/schemas/daytona-io/daytona-io-create-snapshot/)
+- [CreateVolume](https://apis.io/schemas/daytona-io/daytona-io-create-volume/)
+- [CreateWarmPool](https://apis.io/schemas/daytona-io/daytona-io-create-warm-pool/)
+- [DaytonaConfiguration](https://apis.io/schemas/daytona-io/daytona-io-daytona-configuration/)
+- [DockerRegistry](https://apis.io/schemas/daytona-io/daytona-io-docker-registry/)
+- [ExecuteRequest](https://apis.io/schemas/daytona-io/daytona-io-execute-request/)
+- …and 70 more published on APIs.io
 
 #### JSON Structure (7)
 
@@ -216,38 +230,70 @@ Postman and Open Collection request collections.
 - [Daytona admin snapshots API](https://apis.io/collections/daytona-io/open-daytona-io-snapshots-api/)
 - …and 25 more published on APIs.io
 
-#### Governance rules (2)
+#### Overlays (31)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Daytona Api Keys Api Phrasing Overlay](https://apis.io/overlays/daytona-io/daytona-io-api-keys-api-phrasing-overlay/)
+- [Daytona Audit Api Phrasing Overlay](https://apis.io/overlays/daytona-io/daytona-io-audit-api-phrasing-overlay/)
+- [Daytona Computer Use Api Certification Overlay](https://apis.io/overlays/daytona-io/daytona-io-computer-use-api-certification-overlay/)
+- [Daytona Computer Use Api Phrasing Overlay](https://apis.io/overlays/daytona-io/daytona-io-computer-use-api-phrasing-overlay/)
+- [Daytona Config Api Phrasing Overlay](https://apis.io/overlays/daytona-io/daytona-io-config-api-phrasing-overlay/)
+- [Daytona Docker Registry Api Phrasing Overlay](https://apis.io/overlays/daytona-io/daytona-io-docker-registry-api-phrasing-overlay/)
+- [Daytona Filesystem Api Phrasing Overlay](https://apis.io/overlays/daytona-io/daytona-io-filesystem-api-phrasing-overlay/)
+- [Daytona Git Api Phrasing Overlay](https://apis.io/overlays/daytona-io/daytona-io-git-api-phrasing-overlay/)
+- [Daytona Health Api Phrasing Overlay](https://apis.io/overlays/daytona-io/daytona-io-health-api-phrasing-overlay/)
+- [Daytona Info Api Phrasing Overlay](https://apis.io/overlays/daytona-io/daytona-io-info-api-phrasing-overlay/)
+- [Daytona Interpreter Api Certification Overlay](https://apis.io/overlays/daytona-io/daytona-io-interpreter-api-certification-overlay/)
+- [Daytona Interpreter Api Phrasing Overlay](https://apis.io/overlays/daytona-io/daytona-io-interpreter-api-phrasing-overlay/)
+- [Daytona Jobs Api Phrasing Overlay](https://apis.io/overlays/daytona-io/daytona-io-jobs-api-phrasing-overlay/)
+- [Daytona Lsp Api Phrasing Overlay](https://apis.io/overlays/daytona-io/daytona-io-lsp-api-phrasing-overlay/)
+- [Daytona Object Storage Api Phrasing Overlay](https://apis.io/overlays/daytona-io/daytona-io-object-storage-api-phrasing-overlay/)
+- [Daytona Organizations Api Phrasing Overlay](https://apis.io/overlays/daytona-io/daytona-io-organizations-api-phrasing-overlay/)
+- [Daytona Port Api Phrasing Overlay](https://apis.io/overlays/daytona-io/daytona-io-port-api-phrasing-overlay/)
+- [Daytona Preview Api Phrasing Overlay](https://apis.io/overlays/daytona-io/daytona-io-preview-api-phrasing-overlay/)
+- [Daytona Process Api Certification Overlay](https://apis.io/overlays/daytona-io/daytona-io-process-api-certification-overlay/)
+- [Daytona Process Api Phrasing Overlay](https://apis.io/overlays/daytona-io/daytona-io-process-api-phrasing-overlay/)
+- [Daytona Regions Api Phrasing Overlay](https://apis.io/overlays/daytona-io/daytona-io-regions-api-phrasing-overlay/)
+- [Daytona Runners Api Phrasing Overlay](https://apis.io/overlays/daytona-io/daytona-io-runners-api-phrasing-overlay/)
+- [Daytona Sandbox Api Phrasing Overlay](https://apis.io/overlays/daytona-io/daytona-io-sandbox-api-phrasing-overlay/)
+- [Daytona Secret Api Phrasing Overlay](https://apis.io/overlays/daytona-io/daytona-io-secret-api-phrasing-overlay/)
+- [Daytona Server Api Phrasing Overlay](https://apis.io/overlays/daytona-io/daytona-io-server-api-phrasing-overlay/)
+- …and 6 more published on APIs.io
+
+#### Governance rules (3)
 
 Spectral rulesets for the provider's contracts.
 
 - [Daytona — jsonschema rules](https://apis.io/rules/daytona-io/daytona-io-jsonschema-spectral-rules/)
+- [Daytona API Rules](https://apis.io/rules/daytona-io/daytona-io-rules/)
 - [Daytona — daytona rules](https://apis.io/rules/daytona-io/daytona-rules/)
 
 #### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Daytona Io Authentication](https://apis.io/security/daytona-io/daytona-io-authentication/)
-- [Daytona Io Domain Security](https://apis.io/security/daytona-io/daytona-io-domain-security/)
-- [Daytona Io Trust Center](https://apis.io/security/daytona-io/daytona-io-trust-center/)
+- [Daytona Authentication](https://apis.io/security/daytona-io/daytona-io-authentication/)
+- [Daytona Domain Security](https://apis.io/security/daytona-io/daytona-io-domain-security/)
+- [Daytona Trust Center](https://apis.io/security/daytona-io/daytona-io-trust-center/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Daytona Io Plans Pricing](https://apis.io/plans/daytona-io/daytona-io-plans-pricing/)
+- [Daytona Plans Pricing](https://apis.io/plans/daytona-io/daytona-io-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Daytona Io Rate Limits](https://apis.io/rate-limits/daytona-io/daytona-io-rate-limits/)
+- [Daytona Rate Limits](https://apis.io/rate-limits/daytona-io/daytona-io-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Daytona Io Finops](https://apis.io/finops/daytona-io/daytona-io-finops/)
+- [Daytona Finops](https://apis.io/finops/daytona-io/daytona-io-finops/)
 
 ## Where to find this API
 
@@ -259,8 +305,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [API reference](https://www.daytona.io/docs/en/tools/api/)
 - [Pricing](https://www.daytona.io/pricing)
 - [Support](https://go.daytona.io/slack)
+- [Changelog](https://www.daytona.io/changelog)
 - [Blog](https://www.daytona.io/dotfiles)
 - [Security](https://www.daytona.io/docs/en/security/security-exhibit)
+- [Compliance](https://trust.daytona.io/)
 - [Trust centre](https://trust.daytona.io/)
 - [Terms of service](https://www.daytona.io/terms-of-service)
 - [Privacy policy](https://www.daytona.io/privacy-policy)
@@ -269,18 +317,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 69.4** — exemplar · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 71.6** — exemplar · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 71.4 |
-| Contract quality | 59.7 |
+| Discoverability | 78.6 |
+| Contract quality | 62.3 |
 | Contract governance | 27.3 |
-| Operational transparency | 63.2 |
+| Operational transparency | 61.9 |
 | Developer ergonomics | 89.3 |
-| Access clarity | 84.2 |
+| Access clarity | 89.4 |
 
-**Agent readiness 30.9** — agent-ready
+**Agent readiness 30.7** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -293,7 +341,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Error Semantics | — |
 | OpenAPI Examples | partial |
 | Rate Limit Signal | documented (partial credit) |
-| Event Surface Described | yes |
+| Event Surface Described | verified |
 | Agent Skills | — |
 | Well Known Catalog | — |
 | Consent Identity | — |
@@ -305,6 +353,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | — |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 27.3** — Horizontal (data, software, accessibility, platform)
 
