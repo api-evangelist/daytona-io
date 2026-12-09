@@ -101,7 +101,7 @@ Everything profiled for Daytona is published on APIs.io rather than in this repo
 - [Daytona Webhooks API](https://apis.io/apis/daytona-io/daytona-io-webhooks-api/) — The webhooks API from Daytona — 3 operation(s) for webhooks.
 - [Daytona Secret API](https://apis.io/apis/daytona-io/daytona-io-secret-api/) — The secret API from Daytona — 3 operation(s) for secret.
 - [Daytona Warm Pools API](https://apis.io/apis/daytona-io/daytona-io-warm-pools-api/) — The warm-pools API from Daytona — 2 operation(s) for warm-pools.
-- [Daytona Filesystem API](https://apis.io/apis/daytona-io/daytona-io-filesystem-api/) — The Filesystem API from Daytona, for filesystem.
+- [Daytona Filesystem API](https://apis.io/apis/daytona-io/daytona-io-filesystem-api/) — The Filesystem API from Daytona — 12 operation(s) for filesystem.
 
 ### Published properties
 
